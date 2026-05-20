@@ -1,0 +1,118 @@
+16:54:47.010 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  F:\Automation Testing\qafox\master.xml
+
+16:54:53.288 [main] INFO  testCases.TC001_AccountRegistrationTest - ****start TC001_AccountRegistrationTest ****
+16:54:53.499 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click MyAccount ****
+16:54:54.050 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Register ****
+16:54:54.757 [main] INFO  testCases.TC001_AccountRegistrationTest - **** enter user details ****
+16:54:56.971 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Continue button ****
+16:54:56.971 [main] INFO  testCases.TC001_AccountRegistrationTest - *** verify registration validation ****
+16:54:58.882 [main] ERROR testCases.TC001_AccountRegistrationTest - test case failed
+16:55:02.340 [main] INFO  testCases.TC002_LoginTest - **** start TC002_LoginTest ****
+16:55:02.569 [main] INFO  testCases.TC002_LoginTest - **** click on MyAccount ****
+16:55:03.370 [main] INFO  testCases.TC002_LoginTest - **** click on Login ****
+16:55:03.507 [main] INFO  testCases.TC002_LoginTest - **** enter email ****
+16:55:03.604 [main] INFO  testCases.TC002_LoginTest - **** enter password ****
+16:55:03.720 [main] INFO  testCases.TC002_LoginTest - **** click login ****
+16:55:07.281 [main] INFO  testCases.TC002_LoginTest - **** end TC002_LoginTest  ****
+15:16:27.562 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  F:\Automation Testing\qafox\master.xml
+
+15:16:31.214 [main] INFO  testCases.TC001_AccountRegistrationTest - ****start TC001_AccountRegistrationTest ****
+15:16:31.506 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click MyAccount ****
+15:16:32.004 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Register ****
+15:16:32.939 [main] INFO  testCases.TC001_AccountRegistrationTest - **** enter user details ****
+15:16:36.136 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Continue button ****
+15:16:36.136 [main] INFO  testCases.TC001_AccountRegistrationTest - *** verify registration validation ****
+15:16:36.221 [main] ERROR testCases.TC001_AccountRegistrationTest - test case failed
+15:16:38.829 [main] INFO  testCases.TC002_LoginTest - **** start TC002_LoginTest ****
+15:16:39.024 [main] INFO  testCases.TC002_LoginTest - **** click on MyAccount ****
+15:16:39.352 [main] INFO  testCases.TC002_LoginTest - **** click on Login ****
+15:16:39.554 [main] INFO  testCases.TC002_LoginTest - **** enter email ****
+15:16:39.666 [main] INFO  testCases.TC002_LoginTest - **** enter password ****
+15:16:40.658 [main] INFO  testCases.TC002_LoginTest - **** click login ****
+15:16:41.246 [main] INFO  testCases.TC002_LoginTest - **** end TC002_LoginTest  ****
+11:45:23.007 [main] INFO  testCases.TC001_AccountRegistrationTest - ****start TC001_AccountRegistrationTest ****
+11:45:23.485 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click MyAccount ****
+11:45:25.484 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Register ****
+11:45:26.720 [main] INFO  testCases.TC001_AccountRegistrationTest - **** enter user details ****
+11:45:29.088 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Continue button ****
+11:45:29.090 [main] INFO  testCases.TC001_AccountRegistrationTest - *** verify registration validation ****
+11:45:30.341 [main] ERROR testCases.TC001_AccountRegistrationTest - test case failed
+11:45:37.719 [main] INFO  testCases.TC002_LoginTest - **** start TC002_LoginTest ****
+11:45:37.980 [main] INFO  testCases.TC002_LoginTest - **** click on MyAccount ****
+11:45:38.370 [main] INFO  testCases.TC002_LoginTest - **** click on Login ****
+11:45:38.608 [main] INFO  testCases.TC002_LoginTest - **** enter email ****
+11:45:38.738 [main] INFO  testCases.TC002_LoginTest - **** enter password ****
+11:45:38.920 [main] INFO  testCases.TC002_LoginTest - **** click login ****
+11:45:40.514 [main] INFO  testCases.TC002_LoginTest - **** end TC002_LoginTest  ****
+11:48:06.491 [main] INFO  testCases.TC001_AccountRegistrationTest - ****start TC001_AccountRegistrationTest ****
+11:48:06.748 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click MyAccount ****
+11:48:07.296 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Register ****
+11:48:08.275 [main] INFO  testCases.TC001_AccountRegistrationTest - **** enter user details ****
+11:48:11.760 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Continue button ****
+11:48:11.760 [main] INFO  testCases.TC001_AccountRegistrationTest - *** verify registration validation ****
+11:48:11.818 [main] INFO  testCases.TC001_AccountRegistrationTest - *** end execution ****
+11:48:15.067 [main] INFO  testCases.TC002_LoginTest - **** start TC002_LoginTest ****
+11:48:15.276 [main] INFO  testCases.TC002_LoginTest - **** click on MyAccount ****
+11:48:15.712 [main] INFO  testCases.TC002_LoginTest - **** click on Login ****
+11:48:15.938 [main] INFO  testCases.TC002_LoginTest - **** enter email ****
+11:48:16.083 [main] INFO  testCases.TC002_LoginTest - **** enter password ****
+11:48:17.780 [main] INFO  testCases.TC002_LoginTest - **** click login ****
+11:48:18.442 [main] INFO  testCases.TC002_LoginTest - **** end TC002_LoginTest  ****
+12:55:32.769 [main] INFO  testCases.TC001_AccountRegistrationTest - ****start TC001_AccountRegistrationTest ****
+12:55:33.122 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click MyAccount ****
+12:55:33.566 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Register ****
+12:55:34.165 [main] INFO  testCases.TC001_AccountRegistrationTest - **** enter user details ****
+12:55:37.908 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Continue button ****
+12:55:37.909 [main] INFO  testCases.TC001_AccountRegistrationTest - *** verify registration validation ****
+12:55:37.954 [main] INFO  testCases.TC001_AccountRegistrationTest - *** end execution ****
+12:55:40.352 [main] INFO  testCases.TC002_LoginTest - **** start TC002_LoginTest ****
+12:55:40.450 [main] INFO  testCases.TC002_LoginTest - **** click on MyAccount ****
+12:55:40.713 [main] INFO  testCases.TC002_LoginTest - **** click on Login ****
+12:55:40.865 [main] INFO  testCases.TC002_LoginTest - **** enter email ****
+12:55:40.949 [main] INFO  testCases.TC002_LoginTest - **** enter password ****
+12:55:41.049 [main] INFO  testCases.TC002_LoginTest - **** click login ****
+12:55:42.315 [main] INFO  testCases.TC002_LoginTest - **** end TC002_LoginTest  ****
+12:56:38.437 [main] INFO  testCases.TC001_AccountRegistrationTest - ****start TC001_AccountRegistrationTest ****
+12:56:38.564 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click MyAccount ****
+12:56:38.944 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Register ****
+12:56:39.407 [main] INFO  testCases.TC001_AccountRegistrationTest - **** enter user details ****
+12:56:42.807 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Continue button ****
+12:56:42.807 [main] INFO  testCases.TC001_AccountRegistrationTest - *** verify registration validation ****
+12:56:42.854 [main] INFO  testCases.TC001_AccountRegistrationTest - *** end execution ****
+12:56:45.821 [main] INFO  testCases.TC002_LoginTest - **** start TC002_LoginTest ****
+12:56:45.930 [main] INFO  testCases.TC002_LoginTest - **** click on MyAccount ****
+12:56:46.289 [main] INFO  testCases.TC002_LoginTest - **** click on Login ****
+12:56:46.529 [main] INFO  testCases.TC002_LoginTest - **** enter email ****
+12:56:46.714 [main] INFO  testCases.TC002_LoginTest - **** enter password ****
+12:56:47.653 [main] INFO  testCases.TC002_LoginTest - **** click login ****
+12:56:48.230 [main] INFO  testCases.TC002_LoginTest - **** end TC002_LoginTest  ****
+13:05:45.550 [main] INFO  testCases.TC001_AccountRegistrationTest - ****start TC001_AccountRegistrationTest ****
+13:05:45.699 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click MyAccount ****
+13:05:46.061 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Register ****
+13:05:46.827 [main] INFO  testCases.TC001_AccountRegistrationTest - **** enter user details ****
+13:05:49.007 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Continue button ****
+13:05:49.007 [main] INFO  testCases.TC001_AccountRegistrationTest - *** verify registration validation ****
+13:05:49.996 [main] INFO  testCases.TC001_AccountRegistrationTest - *** end execution ****
+13:05:55.456 [main] INFO  testCases.TC002_LoginTest - **** start TC002_LoginTest ****
+13:05:55.549 [main] INFO  testCases.TC002_LoginTest - **** click on MyAccount ****
+13:05:55.813 [main] INFO  testCases.TC002_LoginTest - **** click on Login ****
+13:05:55.914 [main] INFO  testCases.TC002_LoginTest - **** enter email ****
+13:05:55.994 [main] INFO  testCases.TC002_LoginTest - **** enter password ****
+13:05:56.098 [main] INFO  testCases.TC002_LoginTest - **** click login ****
+13:05:57.369 [main] INFO  testCases.TC002_LoginTest - **** end TC002_LoginTest  ****
+13:06:22.129 [main] INFO  testCases.TC001_AccountRegistrationTest - ****start TC001_AccountRegistrationTest ****
+13:06:22.240 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click MyAccount ****
+13:06:22.600 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Register ****
+13:06:23.122 [main] INFO  testCases.TC001_AccountRegistrationTest - **** enter user details ****
+13:06:25.365 [main] INFO  testCases.TC001_AccountRegistrationTest - ****click Continue button ****
+13:06:25.365 [main] INFO  testCases.TC001_AccountRegistrationTest - *** verify registration validation ****
+13:06:26.743 [main] INFO  testCases.TC001_AccountRegistrationTest - *** end execution ****
+13:06:29.729 [main] INFO  testCases.TC002_LoginTest - **** start TC002_LoginTest ****
+13:06:29.857 [main] INFO  testCases.TC002_LoginTest - **** click on MyAccount ****
+13:06:30.177 [main] INFO  testCases.TC002_LoginTest - **** click on Login ****
+13:06:30.311 [main] INFO  testCases.TC002_LoginTest - **** enter email ****
+13:06:30.367 [main] INFO  testCases.TC002_LoginTest - **** enter password ****
+13:06:30.443 [main] INFO  testCases.TC002_LoginTest - **** click login ****
+13:06:31.709 [main] INFO  testCases.TC002_LoginTest - **** end TC002_LoginTest  ****
